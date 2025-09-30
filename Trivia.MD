@@ -23,7 +23,7 @@ Tipe data yang pasti ada hampir di tiap bahasa pemrograman adalah
 <hr>
 
 ### Deklarasi
-Deklarasi
+Membuat variabel tanpa perlu memberikan data awal
 
 ``` C
 <tipe-data> <nama-variabel>
@@ -34,6 +34,7 @@ char[] string;
 ```
 
 ### Inisialisasi
+Membuat variabel dengan memberikan data awal
 
 ``` C
 <tipe-data> <nama-variabel> = <data>
@@ -146,13 +147,13 @@ int aritmatika = 78 * 90;
 Operator yang memakai tiga operand. Operator Ternary disebut juga operator kondisional
 
 ```
-<nama-variable> = <kondisi> ? <statement1> : <statement2>;
+<nama-variable> = (<kondisi>) ? <statement1> : <statement2>;
 ```
 
 atau
 
 ```
-<kondisi> ? <nama-variable> = <statement1> : <nama-variable> = <statement2>;
+(<kondisi>) ? <nama-variable> = <statement1> : <nama-variable> = <statement2>;
 ```
 
 Contoh Operator Ternary
@@ -212,11 +213,25 @@ Operator untuk melakukan operasi logika
 | Logical OR | \|\| | 
 | Logical NOT | ! | 
 
+## Command untuk menjalankan source code C
+1. Compile terlebih dahulu
+```
+gcc -o <nama_file>.exe <nama_file>.c
+```
+2. eksekusi
+```
+./<nama_file>.exe
+```
+## Command untuk menjalankan source code Python
+```
+python <nama_file>.py
+```
+
 ## Rekomendasi Bacaan
-https://www.geeksforgeeks.org/dsa/variables-programming/
-https://www.geeksforgeeks.org/c/operators-in-c/
+https://www.geeksforgeeks.org/dsa/variables-programming/<br>
+https://www.geeksforgeeks.org/c/operators-in-c/<br>
 https://www.geeksforgeeks.org/c/bitwise-operators-in-c-cpp/
 
 ## Rekomendasi Video Youtube
-https://youtu.be/KJgsSFOSQv0?si=QJdmoKCoN5_VWnWO
+https://youtu.be/KJgsSFOSQv0?si=QJdmoKCoN5_VWnWO <br>
 https://youtu.be/rJrd2QMVbGM?si=YhbaWza_UiiyhPK2
